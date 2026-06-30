@@ -34,12 +34,12 @@ A statistical prediction and simulation engine for the 2026 FIFA World Cup. This
   To run the 10,000 tournament simulations and print the detailed progression probability table directly in your terminal:
   ```bash
      python monte_carlo_simulation.py
-    ```
+  ```
 2.  **Generate the Visual Analytics Chart**
   To run the simulation pipeline and generate a clean probability distribution chart of the tournament favorites:
   ```bash
      python plot_predictions.py
-    ```
+  ```
 
 The resulting figure will be saved automatically under data/processed/chances_victoire.png.
 
