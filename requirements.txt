@@ -1,4 +1,7 @@
 requests
 pandas
-scikit-learn
 numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
